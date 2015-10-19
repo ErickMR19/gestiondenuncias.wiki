@@ -1,1 +1,1 @@
-Pagina para consultas, P/F, documentación y *roadmap* del módulo de Gestión de Denuncias 
+Pagina para consultas, [P/F](https://github.com/ErickMR19/gestiondenuncias/wiki/Preguntas-Frecuentes), documentación y *roadmap* del módulo de Gestión de Denuncias 
